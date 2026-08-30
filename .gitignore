@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.db
+backend/vigil.db
+node_modules/
+frontend/dist/
+frontend/node_modules/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
